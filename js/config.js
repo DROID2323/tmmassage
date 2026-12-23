@@ -12,5 +12,5 @@
  */
 window.TM_CONFIG = {
   leadUrl: "https://tm-massage-lead.dimagosovskij9.workers.dev",
-  analyticsToken: ""
+  analyticsToken: "24c824eeb2ba4783b23d3a9416a0fb40"
 };
