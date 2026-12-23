@@ -1,0 +1,51 @@
+{
+  "name": "TM MASSAGE — масаж у Моршині",
+  "short_name": "TM MASSAGE",
+  "lang": "uk",
+  "dir": "ltr",
+  "description": "Масажна студія в Моршині: масаж, масажні апарати й карпатські трави. Запис онлайн.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "screenshots/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "screenshots/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "screenshots/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Масажі",
+      "url": "./html/OSNOVNI_STORINKU/Massage.html"
+    },
+    {
+      "name": "Лікувальні трави",
+      "url": "./html/OSNOVNI_STORINKU/Likuvalni-travy.html"
+    },
+    {
+      "name": "Контакти й маршрут",
+      "url": "./html/OSNOVNI_STORINKU/Kontakty.html"
+    }
+  ]
+}
