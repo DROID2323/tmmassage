@@ -11,6 +11,6 @@
  *   Приклад: "a1b2c3d4e5f6..."  Поки порожньо, статистика вимкнена.
  */
 window.TM_CONFIG = {
-  leadUrl: "",
+  leadUrl: "https://tm-massage-lead.dimagosovskij9.workers.dev",
   analyticsToken: ""
 };
