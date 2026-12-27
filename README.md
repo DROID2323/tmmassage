@@ -56,7 +56,7 @@ Cloudflare знадобиться і для пошти, і для заявок, 
 3. Дізнайтеся свій **chat id**: напишіть боту **@userinfobot** — він відповість числом `Id`.
    Заявки приходитимуть вам в особисті повідомлення від вашого бота.
 
-### 3.2. Worker на Cloudflare
+### 3.2. Worker і база записів на Cloudflare
 
 1. [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages** → **Create** → **Create Worker** → назва `tm-massage-lead` → **Deploy**.
 2. **Edit code** → видаліть усе й вставте вміст файлу `telegram-worker/worker.js` з цього репозиторію → **Deploy**.
@@ -64,9 +64,12 @@ Cloudflare знадобиться і для пошти, і для заявок, 
    - `TELEGRAM_BOT_TOKEN` — тип **Secret** — токен з кроку 3.1;
    - `TELEGRAM_CHAT_ID` — тип **Secret** — ваш id;
    - `ALLOWED_ORIGINS` — тип **Text** — `https://tm-massage.com.ua,https://www.tm-massage.com.ua`.
-     Поки домен не підключено, додайте через кому ще й `https://ВАШ-ЛОГІН.github.io`.
-   - Натисніть **Deploy**.
-4. Скопіюйте адресу воркера, наприклад `https://tm-massage-lead.vash-akaunt.workers.dev`.
+4. **Storage & Databases → D1** → **Create** → назва `tm-massage-zapysy`.
+5. Worker → **Bindings** → **Add → D1 database** → Variable name `DB`, база `tm-massage-zapysy` → **Deploy**. Таблиці створяться самі.
+6. Відкрийте в браузері `https://АДРЕСА-ВОРКЕРА/setup` — мають бути самі зелені позначки, а в Telegram прийде меню.
+
+Години роботи, крок часу й термін запису наперед змінюються на початку `worker.js` (HOURS, DAYS_AHEAD, MIN_NOTICE). Години на сайті міняються окремо.
+Без бази (кроки 4–6) форма працює по-старому: «Зранку / Вдень / Будь-коли».
 
 ### 3.3. Вписати адресу на сайт
 
